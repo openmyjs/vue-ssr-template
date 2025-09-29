@@ -1,0 +1,51 @@
+{
+  "recommendations": [
+    // ===== 核心扩展 (仿 WebStorm 体验) =====
+    "pkief.material-icon-theme",
+    "alefragnani.project-manager",
+    "alefragnani.bookmarks",
+    "sleistner.vscode-fileutils",
+    
+    // ===== Vue 开发 =====
+    "vue.volar",
+    "vue.vscode-typescript-vue-plugin",
+    
+    // ===== 代码质量 =====
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    
+    // ===== Git 增强 =====
+    "eamodio.gitlens",
+    
+    // ===== 代码导航和智能提示 =====
+    "christian-kohler.path-intellisense",
+    "formulahendry.auto-rename-tag",
+    "ms-vscode.vscode-typescript-next",
+    "bradlc.vscode-tailwindcss",
+    
+    // ===== 主题和外观 =====
+    "zhuangtongfa.material-theme",
+    "ms-vscode.theme-materialkit",
+    
+    // ===== 实用工具 =====
+    "ms-vscode.vscode-json",
+    "ms-vscode.vscode-typescript-next",
+    "ms-vscode.vscode-eslint",
+    
+    // ===== 文件操作增强 =====
+    "johnstoncode.svn-scm",
+    "ms-vscode.vscode-json",
+    
+    // ===== 代码片段和模板 =====
+    "formulahendry.auto-close-tag",
+    "formulahendry.auto-rename-tag",
+    
+    // ===== 调试和测试 =====
+    "ms-vscode.vscode-json",
+    "ms-vscode.vscode-typescript-next"
+  ],
+  "unwantedRecommendations": [
+    "ms-vscode.vscode-typescript",
+    "octref.vetur"
+  ]
+}
