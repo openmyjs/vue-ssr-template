@@ -5,7 +5,7 @@ import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
-export default function ({ command, mode }) {
+export default function ({ command, mode }: any) {
   console.log('command', command)
   console.log('mode', mode)
 
